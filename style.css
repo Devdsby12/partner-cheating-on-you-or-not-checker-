@@ -1,0 +1,33 @@
+h1{
+    color: khaki;
+    background-color: aqua;
+    text-align: center;
+}
+button{
+    display: block;
+    text-align: center;
+    margin: auto;
+    color:rgb(59, 8, 73);
+    background-color: bisque;
+    height: 40px;
+    width: 130px;
+
+}
+#result{
+    color: chartreuse;
+    margin: 40px 10px 10px 10px;
+    padding-top: 0;
+    text-align: center;
+    display: block;
+    font-size: 30px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 49% {
+        opacity: 31;
+    }
+    50%, 100% {
+        opacity: 0;
+    }
+} 
